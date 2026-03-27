@@ -1,0 +1,121 @@
+.about-page {
+    padding-top: 0;
+}
+
+.about-hero {
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    color: var(--on-primary);
+    padding: 160px 0 80px;
+    text-align: center;
+    border-radius: 0 0 var(--radius-lg) var(--radius-lg);
+    margin-bottom: 4rem;
+}
+
+.about-hero__content h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin-bottom: 1rem;
+    font-weight: 700;
+}
+
+.about-hero__content p {
+    font-size: 1.25rem;
+    max-width: 600px;
+    margin: 0 auto;
+    opacity: 0.9;
+}
+
+.about-body {
+    max-width: 900px;
+    margin: 0 auto;
+    padding-bottom: 6rem;
+}
+
+.about-intro,
+.about-mission,
+.about-features {
+    margin-bottom: 4rem;
+}
+
+.about-body h2 {
+    font-size: 2rem;
+    color: var(--on-surface);
+    margin-bottom: 1.5rem;
+    font-weight: 600;
+}
+
+.about-intro p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--on-surface-variant);
+}
+
+.mission-card {
+    background: var(--surface-low);
+    border-radius: var(--radius-md);
+    padding: 2.5rem;
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--outline-variant);
+    border-left: 4px solid var(--primary);
+}
+
+.mission-card p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--on-surface-variant);
+}
+
+.mission-card p:first-child {
+    font-size: 1.25rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.feature-card {
+    background: var(--surface-low);
+    padding: 2rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    border: 1px solid var(--outline-variant);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-md);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+    font-size: 1.25rem;
+    color: var(--on-surface);
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+}
+
+.feature-card p {
+    color: var(--on-surface-variant);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+@media (max-width: 768px) {
+    .about-hero {
+        padding: 120px 0 60px;
+    }
+
+    .mission-card {
+        padding: 1.5rem;
+    }
+}
